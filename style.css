@@ -1,0 +1,22 @@
+*{ padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+body {
+    background-color: red;
+}
+
+div{
+    text-align: center;
+    font-size: 35px;
+    padding-top: 60px;
+    margin: 180px;
+}
+
+.resultado {
+    border: 1px solid white;
+    background-color: white;
+    margin-left: 300px;
+    margin-right: 300px;
+}
